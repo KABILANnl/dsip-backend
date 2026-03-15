@@ -1,4 +1,4 @@
-Set-Location "D:\projects\DSIP-Backend"
+Set-Location "C:\Users\kabil\dsip-BE-project-tasks"
 
 # Set environment variables
 $env:GOOGLE_CLIENT_ID = "dummy-client-id"
